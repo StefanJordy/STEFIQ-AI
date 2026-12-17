@@ -1,10 +1,69 @@
-# STEFIQ AI
+<div align="center">
+  <img src="assets/logo.png" alt="STEFIQ AI logo" width="420">
 
-**Research planning and evidence review for secondary data · v0.5.1**
+  <h1>STEFIQ AI</h1>
+  <p><strong>Scientific Research Intelligence System</strong></p>
+  <p><em>Think beyond the data.</em></p>
 
-STEFIQ helps researchers document study proposals, check whether available variables support a design, and track evidence behind claims. It combines local Python tools, optional R scripts and instructions for an AI assistant. Researchers select sources, judge evidence and approve conclusions.
+  <img src="https://img.shields.io/badge/version-0.5.1-168C82" alt="Version 0.5.1">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-168C82" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Python-tested%203.14-3776AB" alt="Python tested with 3.14">
+  <img src="https://img.shields.io/badge/R-optional-276DC3" alt="Optional R workflows">
+  <p>Research-focused · Human-supervised · Reproducible examples</p>
+</div>
 
-## Run two offline examples
+## Overview
+
+STEFIQ AI is an AI-assisted research framework for epidemiology, biomedical research and secondary health data analysis. It helps researchers document study proposals, check whether available variables support a design, and track evidence behind claims. It combines local Python tools, optional R scripts and instructions for a compatible AI assistant. Researchers select sources, judge evidence and approve conclusions.
+
+**Release v0.5.1** provides local research-planning tools and synthetic demonstrations, not an autonomous scientist or a clinical decision system.
+
+## Contents
+
+- [Capabilities](#capabilities)
+- [Research workflow](#research-workflow)
+- [Quick start](#quick-start)
+- [Architecture](#how-the-components-fit-together)
+- [Boundaries and data handling](#boundaries-and-data-handling)
+- [Citation and attribution](#citation-and-attribution)
+- [Reproduce the offline checks](#reproduce-the-offline-checks)
+- [Roadmap](#roadmap)
+
+## Capabilities
+
+| Area | Research support |
+| --- | --- |
+| Discovery | Structure research questions and candidate proposals. |
+| Evidence and novelty | Support literature searches, bibliographic checks and assessment of prior work. |
+| Data intelligence | Review dataset metadata, approved aggregate profiles and declared feasibility. |
+| Scientific methods | Document study designs, constraints and epidemiological analysis plans. |
+| Critical review | Identify missing information and methodological limitations. |
+| Publication support | Assess potential editorial fit without guaranteeing acceptance. |
+
+## Research workflow
+
+```mermaid
+flowchart TD
+    A[Research question or dataset metadata] --> B[Discovery and data assessment]
+    B --> C[Evidence and novelty review]
+    C --> D[Methods and feasibility]
+    D --> E[Critical review]
+    E --> F[Human-reviewed research proposal]
+    E -. Revise .-> B
+```
+
+This diagram describes a conceptual workflow, not an automatically executed pipeline. Human review is required throughout.
+
+## Quick start
+
+Clone the repository (GitHub access is required while it is private):
+
+```sh
+git clone https://github.com/StefanJordy/STEFIQ-AI.git
+cd STEFIQ-AI
+```
+
+### Run two offline examples
 
 Use a local source checkout and Python 3 on your PATH. The examples were checked with Python 3.14 using only the standard library. Run from the project root. No installation, API key, model or dataset download is required for these commands.
 
@@ -70,3 +129,13 @@ The importer tests leave synthetic files under .tmp. Use a new disposable checko
 Preview a sample search offline with `python -I -B -S -X utf8 explorar.py originalidad.json`. Live searches with `--consultar` send terms to external services. Review terms and permissions first. The historical pilot, its snapshot test and output-specific scripts are excluded. The three search plans in this checkout are generic examples.
 
 Third-party dependencies are installed separately and retain their own licenses. The original ARIS notice is included verbatim.
+
+## Roadmap
+
+Potential future work (not implemented or guaranteed in v0.5.1):
+
+- Expand reproducible synthetic examples and independent scientific evaluation.
+- Add continuous integration for automated checks.
+- Improve English-language guides and contributor documentation.
+- Evaluate controlled queries with approved datasets before expanding real-data support.
+- Archive a reviewed release with a persistent scholarly identifier.
