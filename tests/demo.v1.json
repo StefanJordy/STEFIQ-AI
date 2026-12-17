@@ -1,0 +1,137 @@
+{
+  "id": "demo",
+  "version": "v1",
+  "variables": {
+    "evento": {
+      "tipo": "binaria",
+      "definicion": "Indicador de respuesta",
+      "estado": "documentada",
+      "fuente": "Manual artificial §1",
+      "especiales": "NULL sin medición",
+      "consultable": true
+    },
+    "zona": {
+      "tipo": "categoria",
+      "definicion": "Zona 0 o 1",
+      "estado": "documentada",
+      "fuente": "Manual artificial §1",
+      "especiales": "NULL sin medición",
+      "consultable": true
+    },
+    "periodo": {
+      "tipo": "periodo",
+      "definicion": "Año",
+      "estado": "documentada",
+      "fuente": "Manual artificial §1",
+      "especiales": "NULL sin medición",
+      "consultable": true
+    },
+    "banda": {
+      "tipo": "intervalo",
+      "definicion": "Medición por intervalos",
+      "estado": "documentada",
+      "fuente": "Manual artificial §1",
+      "especiales": "NULL sin medición",
+      "consultable": true
+    },
+    "medida": {
+      "tipo": "continua",
+      "definicion": "Puntuación",
+      "estado": "documentada",
+      "fuente": "Manual artificial §1",
+      "especiales": "NULL sin medición",
+      "consultable": true
+    },
+    "edad": {
+      "tipo": "continua",
+      "definicion": "Edad",
+      "estado": "desconocida",
+      "fuente": "Manual artificial §1",
+      "especiales": "NULL sin medición",
+      "consultable": false
+    }
+  },
+  "hechos": [
+    {
+      "tema": "frecuencias",
+      "variables": [
+        "zona"
+      ],
+      "estado": "observada",
+      "valor": {"grupo":"zona 0","n":60,"denominador":120},
+      "fuente": "tests/query.R"
+    },
+    {
+      "tema": "distribucion",
+      "variables": [
+        "banda"
+      ],
+      "estado": "observada",
+      "valor": "60 por intervalo",
+      "fuente": "tests/query.R"
+    },
+    {
+      "tema": "conjunta",
+      "variables": [
+        "evento",
+        "medida"
+      ],
+      "estado": "observada",
+      "valor": "80 de 120",
+      "fuente": "tests/query.R"
+    },
+    {
+      "tema": "eventos",
+      "variables": [
+        "evento"
+      ],
+      "estado": "observada",
+      "valor": "60 de 120",
+      "fuente": "tests/query.R"
+    },
+    {
+      "tema": "calidad",
+      "variables": [
+        "medida"
+      ],
+      "estado": "observada",
+      "valor": "40 faltantes",
+      "fuente": "tests/query.R"
+    },
+    {
+      "tema": "tiempo",
+      "variables": [
+        "periodo"
+      ],
+      "estado": "documentada",
+      "valor": "2019 y 2020",
+      "fuente": "tests/query.R"
+    },
+    {
+      "tema": "geografia",
+      "variables": [
+        "zona"
+      ],
+      "estado": "desconocida",
+      "valor": null,
+      "fuente": "tests/query.R"
+    },
+    {
+      "tema": "relacion",
+      "variables": [
+        "zona",
+        "evento"
+      ],
+      "estado": "inferida",
+      "valor": "Posible heterogeneidad",
+      "fuente": "tests/query.R"
+    },
+    {
+      "tema": "restriccion",
+      "variables": [],
+      "estado": "documentada",
+      "valor": "Simulación determinista",
+      "fuente": "tests/query.R"
+    }
+  ]
+}

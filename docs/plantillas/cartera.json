@@ -1,0 +1,8 @@
+{
+  "datos":{"variables":{},"periodos":null,"eventos":null,"seguimiento":null,"causal":null},
+  "propuestas":[{
+    "id":"P1","requiere":[],"seguimiento":null,"causal":null,"periodos":null,"eventos":null,
+    "diseno":"","desenlace":"","territorio":"","seleccion":"","medicion":"","fuentes":"","etica":"","metodo":"",
+    "novedad":"indeterminada","notas":{},"respaldo":{}
+  }]
+}

@@ -1,0 +1,60 @@
+{
+  "exposicion": "zona",
+  "desenlace": "evento",
+  "covariables": [
+    "medida"
+  ],
+  "controles": {
+    "medicion": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    },
+    "temporalidad": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    },
+    "confusion": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    },
+    "seleccion": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    },
+    "informacion": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    },
+    "ajuste": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    },
+    "denominador": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    },
+    "inferencia": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    },
+    "fuentes": {
+      "estado": "pendiente",
+      "razon": "Por documentar"
+    }
+  },
+  "conjunta": {
+    "n": null,
+    "minimo": null,
+    "respaldo": "Sustituir mínimo y justificar precisión"
+  },
+  "eventos": {
+    "n": null,
+    "minimo": null,
+    "respaldo": "Sustituir mínimo y justificar precisión"
+  },
+  "subgrupo": {
+    "n": null,
+    "minimo": null,
+    "respaldo": "Sustituir mínimo y justificar precisión"
+  }
+}

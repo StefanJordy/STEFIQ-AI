@@ -1,0 +1,10 @@
+[
+  {
+    "id":"example_registry","version":"v1","nombre":"Synthetic registry",
+    "fuente":"Fictional example","unidad":"Synthetic observation",
+    "inicio":"2025-01","fin":"2026-06","filas":400,"columnas":4,
+    "geografia":"Simulated regions","calidad":"Artificial metadata only",
+    "dna":true,"acceso":"No underlying data","limites":"For testing only",
+    "aprobacion":"pendiente","sha256":null
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "id": "demo",
+  "version": "v1",
+  "variables": {
+    "evento": "binaria",
+    "zona": "categoria",
+    "periodo": "periodo",
+    "banda": "intervalo",
+    "medida": "continua"
+  }
+}

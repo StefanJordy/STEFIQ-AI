@@ -1,0 +1,15 @@
+{
+  "datos": {
+    "fuente": "Encuesta sintética de salud de adultos, corte único 2025, una fila por participante",
+    "variables": {"zona":"confirmada","hipertension":"confirmada","ingreso":"ausente","educacion":"inferida"},
+    "periodos":1,"eventos":120,"seguimiento":false,"causal":false
+  },
+  "propuestas":[{
+    "id":"Brecha territorial de hipertensión",
+    "requiere":["zona","hipertension"],
+    "diseno":"ok","desenlace":"ok","territorio":"ok","seleccion":"ok","medicion":"ok",
+    "fuentes":"ok","etica":"ok","metodo":"ok",
+    "seguimiento":false,"causal":false,"periodos":1,"eventos":50,
+    "novedad":"indeterminada"
+  }]
+}

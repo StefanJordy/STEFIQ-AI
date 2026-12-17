@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original evidence sources separately."
+type: software
+title: "STEFIQ AI"
+version: "0.5.1"
+authors:
+  - given-names: "Jordy Stefano Ricardo"
+    family-names: "Vílchez Huisa"
+abstract: "Local research planning, secondary data feasibility checks and evidence review workflows."
+license: MIT
